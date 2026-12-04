@@ -18,7 +18,7 @@ Check modules's version for the package.
 ## Installation
 
 ```bash
-$ npm install git+https://git@github.com/Psychopoulet/react-bootstrap-fontawesome
+$ bun add git+https://git@github.com/Psychopoulet/react-bootstrap-fontawesome
 ```
 
 thanks for [pixabay & audiopapkin](https://pixabay.com/fr/users/audiopapkin-14728698) for the test sound
